@@ -1241,7 +1241,7 @@
     }
 
     function renderOptionB() {
-      const mainLink = currentUser ? "#/dashboard" : "#/register";
+      const mainLink = currentUser ? "https://donald179.github.io/Nexora/#/register" : "https://donald179.github.io/Nexora/#/register";
       const mainLabel = currentUser ? "Ouvrir l'application" : "Créer mon espace";
       return `<div class="presentation-page" id="presentation-top" tabindex="-1">
         <header class="presentation-hero" aria-labelledby="option-b-title">
@@ -1251,7 +1251,7 @@
             <div class="presentation-nav-links">
               <a href="#presentation-captures" data-presentation-scroll="presentation-captures">Captures</a>
               <a href="#presentation-method" data-presentation-scroll="presentation-method">La méthode</a>
-              ${currentUser ? "" : '<a href="#/login">Se connecter</a>'}
+              ${currentUser ? "" : '<a href="https://donald179.github.io/Nexora/#/login">Se connecter</a>'}
               <a class="btn btn-primary ${currentUser ? "" : "presentation-signup"}" href="${mainLink}">${mainLabel}</a>
             </div>
           </nav>
@@ -1283,7 +1283,7 @@
           <section class="presentation-note"><div class="presentation-note-inner presentation-reveal" data-reveal><span class="presentation-note-icon"><i class="bi bi-info-lg" aria-hidden="true"></i></span><div><h2>À propos de l'assistant</h2><p>Dans cette version, l'assistant propose un programme modifiable à partir de règles locales, sans modèle d'intelligence artificielle connecté. Rien n'est ajouté à tes objectifs sans confirmation.</p></div></div></section>
           <section class="presentation-cta"><div class="presentation-inner presentation-reveal" data-reveal><span class="eyebrow">Option B · NEXORA</span><h2>Quel objectif veux-tu faire avancer ?</h2><p>Ajoute une première étape et planifie le temps qu'il te faut pour la réaliser.</p><a class="btn btn-primary d-inline-flex align-items-center" href="${mainLink}">${mainLabel} <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i></a></div></section>
         </main>
-        <footer class="presentation-footer"><span>NEXORA · Tes objectifs. Ton temps. Tes résultats.</span><div>${currentUser ? "" : '<a href="#/login">Se connecter</a><span class="mx-2" aria-hidden="true">·</span>'}<a href="${mainLink}">${mainLabel}</a></div></footer>
+        <footer class="presentation-footer"><span>NEXORA · Tes objectifs. Ton temps. Tes résultats.</span><div>${currentUser ? "" : '<a href="https://donald179.github.io/Nexora/#/login">Se connecter</a><span class="mx-2" aria-hidden="true">·</span>'}<a href="${mainLink}">${mainLabel}</a></div></footer>
       </div>`;
     }
     function observePresentationSections() {
