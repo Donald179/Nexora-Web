@@ -23,7 +23,9 @@ Une connexion Internet est nécessaire pour charger les bibliothèques CDN et la
 
 1. Ouvrir le dossier dans Visual Studio Code.
 2. Lancer `index.html` avec l'extension Live Server.
-3. Depuis la vitrine, choisir « Créer mon espace » ou « Se connecter ».
+3. Depuis la vitrine, « Se connecter » ouvre la [connexion de l'application publiée](https://donald179.github.io/Nexora/#/login). « Créer mon espace » et « S'inscrire » ouvrent l'[inscription](https://donald179.github.io/Nexora/#/register).
+
+Pour tester les formulaires du MVP local au lieu de l'application publiée, ouvrir directement `index.html#/login` ou `index.html#/register` avec Live Server.
 
 La session et les données sont conservées dans le navigateur qui a servi à créer l'espace. Chaque nouveau compte commence avec un espace vide; aucune tâche ou donnée exemple n'est injectée dans le tableau de bord.
 
